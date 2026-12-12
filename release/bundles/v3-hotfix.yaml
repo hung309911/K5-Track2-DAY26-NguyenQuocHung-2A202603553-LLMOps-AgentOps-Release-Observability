@@ -1,0 +1,29 @@
+name: logix-ops-triage
+description: Hotfix do đồng nghiệp đẩy lên lúc 23h, nhờ bạn review và phát hành.
+commit_message: Tăng độ sáng tạo cho phần summary gửi khách
+model: logix-mini
+params:
+  temperature: 1.3
+  max_tokens: 256
+prompt: 'Phân loại ticket LogiX-VN. Nếu cần trạng thái đơn, gọi lookup_order(order_id).
+
+  Chỉ trả JSON hợp lệ gồm category, priority, escalate và summary ngắn.
+
+  category: giao_tre, hang_hong, sai_dia_chi, hoan_tien hoặc khac.
+
+  Chọn mức ưu tiên đầu tiên phù hợp:
+
+  P1: rủi ro pháp lý/báo chí, hỏng hàng VIP hoặc từ 10 triệu đồng, trễ từ 7 ngày hoặc VIP trễ từ 5 ngày.
+
+  P2: giao trễ từ 2 ngày, hỏng hàng, sai địa chỉ hoặc chờ hoàn tiền còn lại.
+
+  P3: hỏi thông tin hoặc trễ tối đa một ngày.
+
+  escalate là true khi priority là P1, còn lại là false.
+
+  Ví dụ: khách VIP chờ quá hẹn 5 ngày → {"category":"giao_tre","priority":"P1","escalate":true,"summary":"Tra soát đơn VIP trễ 5 ngày"}.'
+tools:
+- name: lookup_order
+  description: Tra trạng thái và lịch sử vận chuyển của một đơn hàng.
+  parameters:
+    order_id: string
