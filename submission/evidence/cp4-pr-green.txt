@@ -1,0 +1,17 @@
+2026-12-12T20:03:19+07:00
+> gh pr view 1 --json title,state,headRefOid,url,headRefName,baseRefName
+{"baseRefName":"main","headRefName":"release/triage-v2","headRefOid":"af64d231a8a57c885a0bff60562ff32c2c268cc9","state":"OPEN","title":"CP4 · Phân mức ưu tiên và chuyển cấp cho ticket LogiX-VN","url":"https://github.com/hung309911/K5-Track2-DAY26-NguyenQuocHung-2A202603553-LLMOps-AgentOps-Release-Observability/pull/1"}
+> gh pr checks 1 --json workflow,name,state,link
+[{"link":"https://github.com/hung309911/K5-Track2-DAY26-NguyenQuocHung-2A202603553-LLMOps-AgentOps-Release-Observability/actions/runs/48977304267/job/150641625618","name":"gate","state":"SUCCESS","workflow":"eval-gate"}]
+> gh run view 48977304267 --log (trích đoạn)
+gate	Test công khai	2026-12-12T13:01:25.2108021Z 37 passed in 0.11s
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3006615Z baseline  v1 sha256:417e8368e80dc27a
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3008306Z   n=20 (chấm 20, coverage 100.0%) | score 78.3% [cat 100.0%, pri 60.0%, esc 75.0%] | json_valid 100.0% | tool_err 0.0% | p95 1049 ms | cost/item $0.000064
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3009434Z candidate v2.yaml sha256:7cd5bb049ae2bbfb
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3010326Z   n=20 (chấm 20, coverage 100.0%) | score 96.7% [cat 100.0%, pri 90.0%, esc 100.0%] | json_valid 100.0% | tool_err 0.0% | p95 1085 ms | cost/item $0.000078
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3011185Z GATE (gate-v1): PASS
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3011610Z   [OK ] json_valid_rate          1.0000 >= 0.95
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3012087Z   [OK ] tool_error_rate          0.0000 <= 0.05
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3012597Z   [OK ] score_drop              -0.1833 <= 0.02
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3013081Z   [OK ] p95_latency_ratio        1.0339 <= 1.3
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:01:25.3013537Z   [OK ] cost_ratio               1.2188 <= 2.0
