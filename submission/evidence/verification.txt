@@ -1,0 +1,29 @@
+2026-12-12T20:06:15+07:00 | LogiX-VN | đối chiếu với Langfuse 4.97.0 (local)
+Tái chạy evaluator gốc và so sánh các metric, từng output, trace ID, phiên, version và digest.
+OK  eval-temperature.json                      eval-main-550b8a84    cand-b3397584    20 traces
+OK  eval-v1-417e8368.json                      eval-main-24297b91    v1-417e8368      20 traces
+OK  eval-v1-limit10.json                       eval-main-c1099422    v1-417e8368      10 traces
+OK  eval-v2-peak.json                          eval-peak-e041e241    v2-7cd5bb04      20 traces
+OK  eval-v2-recovery.json                      eval-main-4a43d39a    v2-7cd5bb04      20 traces
+OK  eval-v3-hotfix-7dc82302.json               eval-main-9cce0066    v3-7dc82302      20 traces
+OK  rel-6b7f5bd015-baseline.json               baseline-16591571     v2-7cd5bb04      20 traces
+OK  rel-6b7f5bd015-candidate.json              candidate-297094b4    cand-7dc82302    20 traces
+OK  rel-734f39f654-baseline.json               baseline-7300c019     v2-7cd5bb04      20 traces
+OK  rel-734f39f654-candidate.json              candidate-a32bf896    cand-7dc82302    20 traces
+OK  rel-adcce1e221-baseline.json               baseline-dadc1895     v1-417e8368      20 traces
+OK  rel-adcce1e221-candidate.json              candidate-cbdbb141    cand-7cd5bb04    20 traces
+OK  rel-b8d4bcb79e-baseline.json               baseline-27c2931e     v1-417e8368      20 traces
+OK  rel-b8d4bcb79e-candidate.json              candidate-89fa63e0    cand-7cd5bb04    20 traces
+OK  gate-limit10.json                          INCONCLUSIVE
+OK  gate-temp.json                             FAIL
+OK  rel-6b7f5bd015-gate.json                   FAIL
+OK  rel-734f39f654-gate.json                   FAIL
+OK  rel-adcce1e221-gate.json                   PASS
+OK  rel-b8d4bcb79e-gate.json                   INCONCLUSIVE
+OK  14 evals, 270 traces, 6 gates, 5 audit records, production v2 (local + Langfuse).
+Canary session 7, bucket 7
+5% -> stable
+25% -> stable
+50% -> stable
+100% -> stable
+end_session -> canary at 100%

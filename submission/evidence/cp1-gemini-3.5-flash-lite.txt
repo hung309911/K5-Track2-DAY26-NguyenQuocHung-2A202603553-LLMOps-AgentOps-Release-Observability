@@ -1,0 +1,9 @@
+2026-12-12T20:00:29+07:00
+GEMINI_MODEL=gemini-3.5-flash-lite
+> python src/part1_adk_tracing.py
+[Trích log, bỏ traceback và đường dẫn cục bộ]
+--- Example 1: Hello world agent with a tool call ---
+--- Example 2: Named and filterable traces ---
+--- Example 3: Multi-agent pipeline with Workflow ---
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+exit=1  elapsed=70.838s

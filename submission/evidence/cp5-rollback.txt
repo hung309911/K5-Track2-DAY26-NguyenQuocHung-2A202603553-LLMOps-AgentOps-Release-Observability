@@ -1,0 +1,4 @@
+2026-12-12T20:04:57+07:00
+> python src/run.py rollback --to-version 2 --reason "JSON hợp lệ chỉ còn 90%, score giảm 30 điểm phần trăm và bỏ sót chuyển cấp T033" --ticket INC-263553
+Đã rollback: production -> v2 (release rel-f17d5d63f0)
+exit=0  elapsed=1.173s

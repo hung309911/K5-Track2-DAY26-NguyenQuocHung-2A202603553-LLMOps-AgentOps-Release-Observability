@@ -1,0 +1,20 @@
+2026-12-12T20:04:34+07:00
+> gh pr view 2 --json title,state,headRefOid,url,headRefName,baseRefName
+{"baseRefName":"main","headRefName":"review/v3-hotfix","headRefOid":"182aba8b7f055e5ea8de0a54e06271c77c91f672","state":"OPEN","title":"CP5 · Kiểm tra hotfix tăng temperature trên baseline v2","url":"https://github.com/hung309911/K5-Track2-DAY26-NguyenQuocHung-2A202603553-LLMOps-AgentOps-Release-Observability/pull/2"}
+> gh pr checks 2 --json workflow,name,state,link
+[{"link":"https://github.com/hung309911/K5-Track2-DAY26-NguyenQuocHung-2A202603553-LLMOps-AgentOps-Release-Observability/actions/runs/48977576073/job/150642496259","name":"gate","state":"FAILURE","workflow":"eval-gate"}]
+> gh run view 48977576073 --log (trích đoạn)
+gate	Test công khai	2026-12-12T13:04:21.3446750Z 37 passed in 0.12s
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4469767Z baseline  v2 sha256:7cd5bb049ae2bbfb
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4471667Z   n=20 (chấm 20, coverage 100.0%) | score 96.7% [cat 100.0%, pri 90.0%, esc 100.0%] | json_valid 100.0% | tool_err 0.0% | p95 1085 ms | cost/item $0.000078
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4472924Z candidate v3-hotfix.yaml sha256:7dc823021a30c894
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4474418Z   n=20 (chấm 20, coverage 100.0%) | score 66.7% [cat 80.0%, pri 50.0%, esc 70.0%] | json_valid 90.0% | tool_err 0.0% | p95 1085 ms | cost/item $0.000078
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4475714Z GATE (gate-v1): FAIL
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4476224Z   [X  ] json_valid_rate          0.9000 >= 0.95
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4476893Z   [OK ] tool_error_rate          0.0000 <= 0.05
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4477534Z   [X  ] score_drop               0.3000 <= 0.02
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4478160Z   [OK ] p95_latency_ratio        1.0000 <= 1.3
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4478781Z   [OK ] cost_ratio               1.0000 <= 2.0
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4479563Z   - json_valid_rate = 0.9, cần >= 0.95
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4480305Z   - score_drop = 0.3, cần <= 0.02
+gate	Eval gate cho các bundle trong PR	2026-12-12T13:04:21.4566733Z ##[error]Process completed with exit code 1.
