@@ -1,0 +1,6 @@
+2026-12-12T19:59:14+07:00
+> python src/run.py eval --bundle scratch/v1-temp.yaml --out submission/reports/eval-temperature.json
+v1-temp.yaml [sha256:b33975849fe06000] dataset ds-b05faaa0dc
+  n=20 (chấm 20, coverage 100.0%) | score 55.0% [cat 75.0%, pri 30.0%, esc 60.0%] | json_valid 95.0% | tool_err 0.0% | p95 1049 ms | cost/item $0.000064
+  report: submission\reports\eval-temperature.json
+exit=0  elapsed=2.754s
